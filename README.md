@@ -1,23 +1,22 @@
-# 👨‍💻 Marco Fonseca
+# Marco Fonseca
 
-`Software Developer`
+**Desenvolvedor de software com foco em back-end Java e Spring Boot**
 
-Meu nome é Marco Fonseca, sou do Rio de Janeiro - RJ e formado em Análise e Desenvolvimento de Sistemas (ADS) pela UNINTER. Tenho experiência na entrega de sites e aplicações web, atuando focado na construção de APIs robustas com o ecossistema Java. Aplico boas práticas de engenharia de software, como Clean Code e design patterns, com o objetivo de entregar sistemas escaláveis, eficientes e de fácil manutenção.
+Desenvolvo APIs REST com Java e Spring Boot e tenho experiência na entrega de sites e aplicações web. Sou formado em Análise e Desenvolvimento de Sistemas pela UNINTER e moro no Rio de Janeiro, RJ.
 
-<a href="https://www.linkedin.com/in/fonsecamarco/" target="_blank">
-  <img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+[LinkedIn](https://www.linkedin.com/in/fonsecamarco/)
 
----
+## Projeto em destaque
 
-### 🤖 Linguagens e Tecnologias
+- **Stock Order Manager** — API REST de estoque e pedidos. Usa transações para manter o estoque consistente em compras e cancelamentos simultâneos, com testes de integração em PostgreSQL via Testcontainers. [Código](https://github.com/fonsecamarco/stock-order-manager) · [Demo no Swagger](https://stock-api-production-663783e1.up.railway.app/swagger-ui/index.html)
 
-<img src="https://img.shields.io/badge/Java%2021-0d1117?style=flat-square&logo=openjdk&logoColor=ED8B00&labelColor=2d333b" alt="Java 21" /> <img src="https://img.shields.io/badge/Spring_Boot-0d1117?style=flat-square&logo=spring&logoColor=6DB33F&labelColor=2d333b" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED&labelColor=2d333b" alt="Docker" /> <img src="https://img.shields.io/badge/Maven-0d1117?style=flat-square&logo=apachemaven&logoColor=C71A36&labelColor=2d333b" alt="Maven" /> <img src="https://img.shields.io/badge/IntelliJ_IDEA-0d1117?style=flat-square&logo=intellij-idea&logoColor=white&labelColor=2d333b" alt="IntelliJ IDEA" />
+## Tecnologias usadas em projetos
 
-<br>
+- **Back-end e dados** — Java 21, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, H2 e Flyway.
+- **Testes, documentação e entrega** — JUnit, Testcontainers, JaCoCo, OpenAPI/Swagger, Docker Compose, Maven e GitHub Actions.
+- **Front-end** — React, TypeScript, Vite, Tailwind CSS e React Leaflet.
 
-### 🏅 Certificações
+## Cursos e certificados
 
-<a href="https://www.udemy.com/course/java-curso-completo/?srsltid=AU7gw4UWE1aa_l2CC-RHrZPhNETQtj8_jWd90KVDVESNIL_l4FPJwvSk&couponCode=UDEAFFMX0926" target="_blank">
-  <img src="https://img.shields.io/badge/Udemy-Java_COMPLETO_Programação_Orientada_a_Objetos_+_Projetos-8B5CF6?style=for-the-badge&logo=udemy&logoColor=white" alt="Certificação Java Completo Nélio Alves">
-</a>
+- **Claude Code in Action** — Claude Academy · Certificado de conclusão. [Ver credencial](https://academy.claude.com/verify/87b1ef97fcc5e5f7c9b352c4b727c1d9)
+- **Java Completo: Programação Orientada a Objetos + Projetos** — Nélio Alves, Udemy. [Ver credencial](https://www.udemy.com/certificate/UC-8c29c720-dc6e-47ac-8145-b67d223a1137/)
