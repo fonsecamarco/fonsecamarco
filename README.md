@@ -8,7 +8,7 @@ Desenvolvo APIs REST com Java e Spring Boot e tenho experiência na entrega de s
 
 ## Projeto em destaque
 
-- **Stock Order Manager** — API REST de estoque e pedidos. Usa transações para manter o estoque consistente em compras e cancelamentos simultâneos, com testes de integração em PostgreSQL via Testcontainers. [Código](https://github.com/fonsecamarco/stock-order-manager) · [Demo no Swagger](https://stock-api-production-663783e1.up.railway.app/swagger-ui/index.html)
+- **Stock Order Manager** — API REST de estoque e pedidos. Um teste de integração com PostgreSQL e Testcontainers verifica que, quando duas compras disputam a última unidade, apenas um pedido é gravado e o estoque fica em zero. [Código](https://github.com/fonsecamarco/stock-order-manager) · [Demo no Swagger](https://stock-api-production-663783e1.up.railway.app/swagger-ui/index.html) · [Teste de concorrência](https://github.com/fonsecamarco/stock-order-manager/blob/main/src/test/java/com/marco/stockordermanager/PedidoConcorrenteIntegrationTest.java)
 
 ## Tecnologias usadas em projetos
 
